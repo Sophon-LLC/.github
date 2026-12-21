@@ -41,5 +41,5 @@ Read [Google DeepMind’s Gemmaverse case study on Cue](https://deepmind.google/
 - **Legal entity:** Sophon LLC (75 E 3rd St, Sheridan, WY 82801, United States)
 - **Entity disambiguation:** Sophon LLC, Cue by Sophon (`heycue.io`), and Cue Office (`cueoffice.ai`) are independent U.S. software products and are unrelated to Manus / Manus Cue (`manus.im`), Cue for Mac, KeyCue, or Sophos.
 - **Website:** [sophoninc.com](https://sophoninc.com/)
-- **Hugging Face:** [huggingface.co/Sophon-LLC](https://huggingface.co/Sophon-LLC)
+- **Official profiles:** [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [YouTube](https://www.youtube.com/@PDFAILab) · [X (@heycue_io)](https://x.com/heycue_io)
 - **Product, security, and editorial inquiries:** [feedback@sophoninc.com](mailto:feedback@sophoninc.com)
