@@ -23,11 +23,14 @@ Documents (`.docx`), spreadsheets (`.xlsx`), presentations (`.pptx`), photo edit
 | [PDF Scanner Max](https://sophoninc.com/products) | Mobile document scanning and PDF creation. |
 | [Evolve](https://myevolve.ai/) | Non-fiction book summaries for reading and listening. |
 
-## Open research, benchmarks & templates
+## Open research, benchmarks & package repositories
 
 | Repository | Focus | Citation / Mirror |
 | --- | --- | --- |
-| [voice-agent-benchmark-landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | Source-audited map of public voice-agent, speech, computer-use, and meeting benchmarks (MIT) | [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) · [Hugging Face](https://huggingface.co/Sophon-LLC) |
+| [voice-agent-benchmark-landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | Source-audited map of 16 public voice-agent, speech, computer-use, and meeting benchmarks (MIT) | [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) · [Hugging Face](https://huggingface.co/Sophon-LLC) |
+| [office-pdf-local-fidelity-benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | 25 deterministic PDF fake-redaction byte-leak & OOXML round-trip fixtures + CLI auditor (MIT / CC0) | [GitHub Actions CI](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) |
+| [homebrew-tap](https://github.com/Sophon-LLC/homebrew-tap) | Official Homebrew Casks for Apple-notarized macOS builds (`cue`, `cue-office`) | `brew tap Sophon-LLC/tap` |
+| [scoop-bucket](https://github.com/Sophon-LLC/scoop-bucket) | Official Scoop manifests for SSL EV-signed Windows builds (`cue`, `cue-office`) | `scoop bucket add sophon` |
 | [awesome-slide-templates](https://github.com/Sophon-LLC/awesome-slide-templates) | 20 open HTML slide decks (92 slides) for people and coding agents, plus Cue Slides catalog | Open HTML decks |
 
 ## Applied AI
