@@ -12,7 +12,7 @@ Sophon LLC develops software for working with information and getting tasks done
 Push-to-talk voice dictation into supported desktop apps (such as Slack, Gmail, Notion, Google Docs, Cursor, and VS Code), reviewable screen-context drafting, and local bot-free meeting notes for Zoom, Google Meet, and Microsoft Teams (explicit participant notice and consent are required). Available for macOS 13+ (Apple Silicon and Intel, Apple Developer ID notarized) and Windows 10/11 x64 (SSL Extended Validation code-signed). Free to start; paid plans are detailed on [heycue.io/pricing](https://heycue.io/pricing).
 
 ### [Cue Office](https://cueoffice.ai/) — Unified Office & PDF suite
-Documents (`.docx`), spreadsheets (`.xlsx`), presentations (`.pptx`), photo editing, and PDF reading and annotation in one application with an integrated Cue AI sidebar across Windows, macOS, Linux, iOS, and Android. Free to download with opening and viewing supported documents included on the free plan; editing, saving, exporting, AI features, and advanced PDF utilities (merging, conversion, compression, and OCR) are marked Premium or depend on your selected plan under [cueoffice.ai/terms](https://cueoffice.ai/terms).
+Documents (`.docx`), spreadsheets (`.xlsx`), presentations (`.pptx`), photo editing, and PDF reading and annotation in one application with an integrated Cue AI sidebar across Windows, macOS, Linux, iOS, and Android. Free to download with opening and viewing supported documents included on the free plan; editing, saving, exporting, AI features, and advanced PDF utilities (merging, conversion, compression, and OCR) are marked Premium or depend on your selected plan under [cueoffice.ai/terms](https://cueoffice.ai/terms) ([pricing](https://cueoffice.ai/en/pricing) · [privacy](https://cueoffice.ai/privacy)).
 
 ## Product portfolio
 
@@ -39,7 +39,7 @@ Read [Google DeepMind’s Gemmaverse case study on Cue](https://deepmind.google/
 ## Company, entity disambiguation & contact
 
 - **Legal entity:** Sophon LLC (75 E 3rd St, Sheridan, WY 82801, United States)
-- **Entity disambiguation:** Sophon LLC, Cue by Sophon (`heycue.io`), and Cue Office (`cueoffice.ai`) are independent U.S. software products and are unrelated to Manus / Manus Cue, Cue for Mac, KeyCue, or Sophos.
+- **Entity disambiguation:** Sophon LLC, Cue by Sophon (`heycue.io`), and Cue Office (`cueoffice.ai`) are independent U.S. software products and are unrelated to Manus / Manus Cue (`manus.im`), Cue for Mac, KeyCue, or Sophos.
 - **Website:** [sophoninc.com](https://sophoninc.com/)
 - **Hugging Face:** [huggingface.co/Sophon-LLC](https://huggingface.co/Sophon-LLC)
 - **Product, security, and editorial inquiries:** [feedback@sophoninc.com](mailto:feedback@sophoninc.com)
