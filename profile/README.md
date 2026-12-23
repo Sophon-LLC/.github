@@ -4,7 +4,7 @@
 
 Sophon LLC develops software for working with information and getting tasks done. Our product portfolio brings together desktop voice agents, a unified Office & PDF suite, and focused tools for documents, presentations, and learning.
 
-[Company website](https://sophoninc.com/) · [Cue by Sophon](https://heycue.io/) · [Cue Office](https://cueoffice.ai/) · [Security & Signing](https://heycue.io/security) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Contact](mailto:feedback@sophoninc.com)
+[Company website](https://sophoninc.com/) · [Open Engineering Hub](https://sophon-llc.github.io/) · [Cue by Sophon](https://heycue.io/) · [Cue Office](https://cueoffice.ai/) · [PDF AI](https://sophoninc.com/pdf-ai) · [Security & Signing](https://heycue.io/security) · [Hugging Face](https://huggingface.co/Sophon-LLC) · [Contact](mailto:feedback@sophoninc.com)
 
 ## Flagship products
 
@@ -18,7 +18,7 @@ Documents (`.docx`), spreadsheets (`.xlsx`), presentations (`.pptx`), photo edit
 
 | Product | Focus |
 | --- | --- |
-| [PDF AI](https://chatpdfs.pro/) | Document understanding, questions and answers, and content creation from source materials. |
+| [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) | Turn PDFs into AI podcasts, structured study notes, and visual digests ([Google Play 1M+ installs](https://play.google.com/store/apps/details?id=chatpdf.pro) · [iOS App Store](https://apps.apple.com/app/id6581489325)). |
 | [PPT AI](https://ppt.sophoninc.com/) | AI-assisted presentation creation with editable slides and export options. |
 | [PDF Scanner Max](https://sophoninc.com/products) | Mobile document scanning and PDF creation. |
 | [Evolve](https://myevolve.ai/) | Non-fiction book summaries for reading and listening. |
@@ -27,11 +27,17 @@ Documents (`.docx`), spreadsheets (`.xlsx`), presentations (`.pptx`), photo edit
 
 | Repository | Focus | Citation / Mirror |
 | --- | --- | --- |
-| [voice-agent-benchmark-landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | Source-audited map of 16 public voice-agent, speech, computer-use, and meeting benchmarks (MIT) | [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) · [Hugging Face](https://huggingface.co/Sophon-LLC) |
-| [office-pdf-local-fidelity-benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | 25 deterministic PDF fake-redaction byte-leak & OOXML round-trip fixtures + CLI auditor (MIT / CC0) | [GitHub Actions CI](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) |
+| [sophon-llc.github.io](https://sophon-llc.github.io/) | Canonical GitHub Pages portal with Schema.org JSON-LD, `llms.txt`, and live tools index | [Live Portal](https://sophon-llc.github.io/) · [llms.txt](https://sophon-llc.github.io/llms.txt) |
+| [voice-agent-benchmark-landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | Source-audited map of 16 public voice-agent, speech, computer-use, and meeting benchmarks (MIT / CC0) | [Interactive Explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/) · [Read the Docs](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) · [Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape) |
+| [office-pdf-local-fidelity-benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | 25 deterministic PDF fake-redaction byte-leak & OOXML round-trip fixtures + CLI auditor (MIT / CC0) | [Live Zero-Upload Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) · [Read the Docs](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) · [Hugging Face](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark) · [Kaggle](https://www.kaggle.com/datasets/stephenstovall/office-pdf-local-fidelity-benchmark) |
 | [homebrew-tap](https://github.com/Sophon-LLC/homebrew-tap) | Official Homebrew Casks for Apple-notarized macOS builds (`cue`, `cue-office`) | `brew tap Sophon-LLC/tap` |
 | [scoop-bucket](https://github.com/Sophon-LLC/scoop-bucket) | Official Scoop manifests for SSL EV-signed Windows builds (`cue`, `cue-office`) | `scoop bucket add sophon` |
 | [awesome-slide-templates](https://github.com/Sophon-LLC/awesome-slide-templates) | 20 open HTML slide decks (92 slides) for people and coding agents, plus Cue Slides catalog | Open HTML decks |
+
+## Documentation hubs & technical walkthroughs
+
+- **Verification & docs hubs:** [GitHub Pages Portal](https://sophon-llc.github.io/) · [GitBook Verification Hub](https://sophoninc.gitbook.io/sophoninc-docs/) · [PDF Benchmark Docs (Read the Docs)](https://office-pdf-local-fidelity-benchmark.readthedocs.io/en/latest/) · [Voice Benchmark Docs (Read the Docs)](https://voice-agent-benchmark-landscape.readthedocs.io/en/latest/)
+- **Engineering walkthroughs:** [WordPress.com Overview](https://sophoninc.wordpress.com/2026/12/23/two-open-mit-benchmarks-for-pdf-redaction-security-ooxml-fidelity-and-voice-agent-evaluation/) · [DEV.to (PDF Redaction & OOXML)](https://dev.to/chatjesus/testing-pdf-black-box-redaction-leaks-and-ooxml-fidelity-with-25-deterministic-fixtures-89) · [DEV.to (16 Voice-Agent Benchmarks)](https://dev.to/chatjesus/source-audited-map-of-16-open-voice-agent-and-speech-benchmarks-mit-cli-zenodo-doi-3829) · [Hashnode](https://sophoninc.hashnode.dev/mapping-16-open-voice-agent-benchmarks-from-asr-to-computer-action) · [Zenn.dev (日本語)](https://zenn.dev/sophoninc/articles/519c2afcf139d6) · [One-Command PDF Leak Check Gist](https://gist.github.com/chatjesus/5b8c47c51cf738ccfdabe8df2bbf93e0) · [Telegraph Reference Card](https://telegra.ph/Sophon-LLC-Open-Benchmarks-PDF-Redaction-Leak-Testing-OOXML-Fidelity--Voice-Agent-Evaluation-12-23)
 
 ## Applied AI
 
