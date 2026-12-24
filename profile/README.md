@@ -53,3 +53,9 @@ Read [Google DeepMind’s Gemmaverse case study on Cue](https://deepmind.google/
 - **Hugging Face Live Spaces & Org Datasets (DR 90):** [PDF Redaction Leak Checker Space](https://huggingface.co/spaces/Sophon-LLC/pdf-redaction-leak-checker) · [Voice Agent Benchmark Explorer Space](https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer) · [Voice Benchmark Org Dataset (16 JSONL)](https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape) · [PDF/OOXML Org Dataset (25 Fixtures)](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark)
 - **Official profiles:** [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [YouTube](https://www.youtube.com/@PDFAILab) · [X (@heycue_io)](https://x.com/heycue_io)
 - **Product, security, and editorial inquiries:** [feedback@sophoninc.com](mailto:feedback@sophoninc.com)
+
+### Official MCP Server (`io.github.Sophon-LLC/sophon-mcp`)
+
+- **Official Model Context Protocol (MCP) Registry**: [io.github.Sophon-LLC/sophon-mcp (`v1.0.6`)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Sophon-LLC%2Fsophon-mcp/versions/latest)
+- **Repository (MIT, zero dependencies)**: [Sophon-LLC/sophon-mcp](https://github.com/Sophon-LLC/sophon-mcp) · **Documentation (Read the Docs)**: [sophon-mcp.readthedocs.io](https://sophon-mcp.readthedocs.io/en/latest/)
+- **Capabilities**: Single-pass `O(N)` local PDF redaction/metadata leak auditing (raw + single-stage `/FlateDecode` via built-in `node:zlib`, zero uploads) and read-only queries over our 16 voice-agent benchmarks & 25 PDF/OOXML fidelity fixtures.
