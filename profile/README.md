@@ -52,6 +52,9 @@ Read [Google DeepMind’s Gemmaverse case study on Cue](https://deepmind.google/
 - **Website:** [sophoninc.com](https://sophoninc.com/)
 - **Hugging Face Live Spaces & Org Datasets (DR 90):** [PDF Redaction Leak Checker Space](https://huggingface.co/spaces/Sophon-LLC/pdf-redaction-leak-checker) · [Voice Agent Benchmark Explorer Space](https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer) · [Voice Benchmark Org Dataset (16 JSONL)](https://huggingface.co/datasets/Sophon-LLC/voice-agent-benchmark-landscape) · [PDF/OOXML Org Dataset (25 Fixtures)](https://huggingface.co/datasets/Sophon-LLC/office-pdf-local-fidelity-benchmark)
 - **Official profiles:** [Hugging Face](https://huggingface.co/Sophon-LLC) · [Google Play Developer](https://play.google.com/store/apps/dev?id=8020090021189424158) · [YouTube](https://www.youtube.com/@PDFAILab) · [X (@heycue_io)](https://x.com/heycue_io)
+- **Verified B2B Software Directories (Cue Office):** [G2](https://www.g2.com/products/cue-office/reviews) · [Capterra](https://www.capterra.com/p/10285602/Cue-Office/) · [GetApp](https://www.getapp.com/all-software/a/cue-office/) · [Software Advice](https://www.softwareadvice.com/product/792924-Cue-Office/)
+- **Verified B2B Software Directories (Cue by Sophon):** [G2](https://www.g2.com/products/sophon-llc-cue/reviews) · [Capterra](https://www.capterra.com/p/10285873/Cue/) · [GetApp](https://www.getapp.com/all-software/a/cue-7/) · [Software Advice](https://www.softwareadvice.com/product/793193-Cue/)
+- **Third-Party Agent Skill Ecosystem:** [`pdf-redaction-audit` in `sickn33/agentic-awesome-skills` (54k★)](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pdf-redaction-audit/SKILL.md)
 - **Product, security, and editorial inquiries:** [feedback@sophoninc.com](mailto:feedback@sophoninc.com)
 
 ### Official MCP Server (`io.github.Sophon-LLC/sophon-mcp`)
